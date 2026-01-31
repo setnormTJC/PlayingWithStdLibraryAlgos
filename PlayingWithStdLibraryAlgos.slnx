@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PlayingWithStdLibraryAlgos/PlayingWithStdLibraryAlgos.vcxproj" Id="05c5568a-18dd-4b1e-980b-d2150315a329" />
+</Solution>
